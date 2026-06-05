@@ -1,0 +1,137 @@
+/* Hubungkan basis font dan reset */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* Container HP */
+.app-container {
+    width: 100%;
+    max-width: 412px;
+    background-color: #fff;
+    min-height: 750px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* SISTEM MENYEMBUNYIKAN HALAMAN */
+.page {
+    display: none; /* Sembunyikan default */
+    background-color: #fdfbf7;
+    min-height: 750px;
+    position: relative;
+}
+
+.page.active {
+    display: block; /* Hanya tampilkan jika kelasnya .active */
+}
+
+/* ================= HALAMAN 1 COMPONENT ================= */
+.hero-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('Logo\ KOOPin.jpeg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 20px;
+    height: 200px;
+}
+
+.header-top { display: flex; justify-content: space-between; align-items: center; font-size: 1.1rem; font-weight: 700; }
+.hero-text { margin-top: 25px; }
+.hero-text h1 { font-size: 1.7rem; font-weight: 800; line-height: 1.2; }
+.hero-text p { font-size: 0.85rem; opacity: 0.9; margin-top: 5px; }
+
+.nav-tabs {
+    display: flex; background: white; padding: 10px; margin: -25px 20px 15px 20px;
+    border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); position: relative; z-index: 5; justify-content: space-around;
+}
+.tab-item { display: flex; flex-direction: column; align-items: center; font-size: 0.75rem; color: #8c8c8c; }
+.tab-item i { font-size: 1.2rem; margin-bottom: 4px; }
+.tab-item.active { color: #3F51B5; font-weight: 700; }
+
+.content-section { padding: 10px 20px 90px 20px; }
+.section-title { font-size: 1.1rem; color: #333; margin-bottom: 15px; font-weight: 700; }
+
+/* Menu Card */
+.menu-card { display: flex; background: white; border-radius: 12px; padding: 12px; margin-bottom: 12px; align-items: center; border: 1px solid #f0edf0; }
+.menu-img { width: 65px; height: 65px; border-radius: 8px; background-size: cover; background-position: center; }
+
+/* Gambar Dummy kopi */
+.dummy-Butterscoth { background-image: url('KOOPin\ Coffee.jpeg'); }
+.dummy-Matchalatte { background-image: url('KOOPin\ Matcha.jpeg'); }
+.dummy-Gulaaren { background-image: url('Gula aren.jpeg'); }
+
+.menu-details { flex: 1; padding-left: 12px; }
+.menu-details h4 { font-size: 0.95rem; color: #222; }
+.menu-details .desc { font-size: 0.75rem; color: #777; margin: 2px 0 4px 0; }
+.menu-details .price { font-size: 0.9rem; font-weight: 700; color: #3F51B5; }
+
+/* Counter */
+.counter { display: flex; align-items: center; background: #f5f5f5; border-radius: 20px; padding: 4px 8px; }
+.counter button { border: none; background: none; font-size: 1rem; font-weight: bold; width: 24px; height: 24px; cursor: pointer; }
+.counter span { font-size: 0.85rem; font-weight: 600; margin: 0 8px; min-width: 12px; text-align: center; }
+.counter button.btn-plus { color: white; background: #3F51B5; border-radius: 50%; line-height: 22px; }
+
+.location-box { margin-top: 20px; background: #fdf5f2; padding: 12px; border-radius: 10px; font-size: 0.85rem; }
+.text-maroon { color: #3F51B5; }
+.sub-text { color: #666; font-size: 0.75rem; margin-top: 4px; }
+
+/* Bottom Bar */
+.bottom-bar { position: absolute; bottom: 35px; left: 0; width: 100%; background: white; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 -4px 15px rgba(0,0,0,0.05); }
+.total-info { display: flex; align-items: center; gap: 10px; }
+.total-info i { font-size: 1.3rem; color: #555; }
+.sm-text { font-size: 0.7rem; color: #888; }
+.price-total { font-size: 1rem; font-weight: 700; color: #333; }
+.btn-next { background: #3F51B5; color: white; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+.app-footer { background: #3F51B5; color: rgba(255,255,255,0.7); text-align: center; padding: 10px; font-size: 0.7rem; }
+
+/* ================= HALAMAN 2 COMPONENT ================= */
+.page-header { display: flex; align-items: center; padding: 15px 20px; background: #fff; border-bottom: 1px solid #eee; }
+.btn-back { font-size: 0.85rem; color: #3F51B5; font-weight: 600; cursor: pointer; }
+.header-title { flex: 1; text-align: center; font-weight: 700; font-size: 0.95rem; margin-right: 50px; }
+
+.form-group { margin-top: 15px; margin-bottom: 15px; }
+.form-group label { display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 6px; color: #333; }
+.form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 0.85rem; }
+.section-title-sm { font-size: 0.85rem; font-weight: 700; margin: 15px 0 10px 0; color: #444; }
+
+.summary-card { display: flex; align-items: center; background: white; padding: 10px; border-radius: 10px; margin-bottom: 8px; border: 1px solid #f2eff2; }
+.mini-img { width: 45px; height: 45px; border-radius: 6px; background-size: cover; }
+.summary-info { flex: 1; padding-left: 10px; }
+.summary-info h4 { font-size: 0.85rem; }
+.qty-calc { font-size: 0.75rem; color: #777; }
+.item-total { font-size: 0.85rem; font-weight: 600; }
+
+.total-badge { background: #3e221d; color: #e5c199; display: flex; justify-content: space-between; padding: 15px; border-radius: 8px; margin-top: 15px; font-size: 0.85rem; font-weight: 600; }
+.badge-price { color: #f3be82; font-weight: 700; }
+.btn-action-maroon { width: 100%; background: #3F51B5; color: white; border: none; padding: 14px; border-radius: 8px; font-weight: 600; margin-top: 18px; font-size: 0.9rem; cursor: pointer; }
+
+/* ================= HALAMAN 3 COMPONENT ================= */
+.receipt-paper { background: white; padding: 25px 20px; border-radius: 4px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); position: relative; margin-top: 15px; }
+.receipt-paper::before { content: ""; position: absolute; top: -8px; left: 0; right: 0; height: 8px; background-size: 12px 8px; background-image: radial-gradient(circle, transparent 4px, #fff 5px); }
+.receipt-header { text-align: center; border-bottom: 1px dashed #ccc; padding-bottom: 12px; }
+.receipt-header h2 { font-size: 1.3rem; color: #3F51B5; font-weight: 800; }
+.receipt-header p { font-size: 0.75rem; color: #555; margin-top: 2px; }
+.receipt-meta { border-bottom: 1px dashed #ccc; padding: 12px 0; font-size: 0.8rem; color: #333; }
+.meta-row { display: flex; margin-bottom: 4px; }
+.meta-row span:first-child { width: 90px; }
+.receipt-items { border-bottom: 1px dashed #ccc; padding: 12px 0; font-size: 0.8rem; }
+.r-item { display: flex; justify-content: space-between; margin-bottom: 8px; color: #343434; }
+.receipt-total { display: flex; justify-content: space-between; padding: 15px 0; font-weight: 700; font-size: 0.9rem; }
+.final-price { color: #3F51B5; font-size: 1.05rem; }
+.receipt-footer { text-align: center; font-size: 0.7rem; color: #666; line-height: 1.4; }
+
+.alert-box { background: #e6f5ec; border: 1px dashed #27ae60; padding: 12px; border-radius: 6px; font-size: 0.78rem; color: #1e7e43; margin-top: 15px; line-height: 1.4; }
+.btn-secondary { width: 100%; background: #fff; color: #333; border: 1px solid #ddd; padding: 12px; border-radius: 8px; font-weight: 600; font-size: 0.85rem; margin-top: 15px; cursor: pointer; }
+.btn-whatsapp { width: 100%; background: #25d366; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600; font-size: 0.85rem; margin-top: 10px; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 8px; }

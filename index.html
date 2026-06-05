@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOOPin Coffee UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <section class="page active" id="menu-page">
+            <div class="hero-banner">
+                <div class="header-top">
+                    <span class="brand-logo">
+    <img src="Logo KOOPin.jpeg" alt="Logo KOOPin" style="height: 30px; width: auto; object-fit: contain;">
+</span>
+                    <i class="fa-solid fa-bars menu-icon"></i>
+                </div>
+                <div class="hero-text">
+                    <h1>KOOPin<br>Labs</h1>
+                    <p>teman terbaik untuk harimu yang lebih baik</p>
+                </div>
+            </div>
+
+            <div class="nav-tabs">
+                <div class="tab-item active"><i class="fa-solid fa-house"></i><span>Home</span></div>
+                <div class="tab-item"><i class="fa-solid fa-utensils"></i><span>Menu</span></div>
+                <div class="tab-item"><i class="fa-solid fa-location-dot"></i><span>Lokasi</span></div>
+            </div>
+
+            <div class="content-section">
+                <h3 class="section-title">Menu Favorit</h3>
+                
+                <div class="menu-card" data-id="Butterscoth" data-price="15000" data-name="Butterscoth">
+                    <div class="menu-img dummy-Butterscoth"></div>
+                    <div class="menu-details">
+                        <h4>Butterscotch</h4>
+                        <p class="desc">Creamy & smooth coffee</p>
+                        <p class="price">Rp 15.000</p>
+                    </div>
+                    <div class="counter">
+                        <button class="btn-minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="btn-plus">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-id="Matchalatte" data-price="15000" data-name="Matchalatte">
+                    <div class="menu-img dummy-Matchalatte"></div>
+                    <div class="menu-details">
+                        <h4>Matcha latte</h4>
+                        <p class="desc">Slim & Swap coffee</p>
+                        <p class="price">Rp 15.000</p>
+                    </div>
+                    <div class="counter">
+                        <button class="btn-minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="btn-plus">+</button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-id="Gulaaren" data-price="15000" data-name="Gulaaren">
+                    <div class="menu-img dummy-Gulaaren"></div>
+                    <div class="menu-details">
+                        <h4>Gula Aren</h4>
+                        <p class="desc">Foamy & rich taste</p>
+                        <p class="price">Rp 15.000</p>
+                    </div>
+                    <div class="counter">
+                        <button class="btn-minus">-</button>
+                        <span class="qty">0</span>
+                        <button class="btn-plus">+</button>
+                    </div>
+                </div>
+
+                <div class="location-box">
+                    <p><i class="fa-solid fa-location-dot text-maroon"></i> <strong>Lokasi Kami</strong></p>
+                    <p class="sub-text">Kosambi, Kab Tangerang</p>
+                </div>
+            </div>
+
+            <div class="bottom-bar">
+                <div class="total-info">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <div>
+                        <p class="sm-text">Total Pesanan</p>
+                        <p class="price-total" id="total-halaman-1">Rp 0</p>
+                    </div>
+                </div>
+                <button class="btn-next" id="ke-halaman-2">Lanjutkan</button>
+            </div>
+            
+            <footer class="app-footer">© 2026 KOOPinlabs. All Rights Reserved.</footer>
+        </section>
+
+
+        <section class="page" id="detail-page">
+            <div class="page-header">
+                <span class="btn-back" id="kembali-ke-halaman-1"><i class="fa-solid fa-arrow-left"></i> Kembali</span>
+                <span class="header-title">Detail Pesanan Kamu</span>
+            </div>
+
+            <div class="content-section">
+                <div class="form-group">
+                    <label>Nama Kamu (Biar Gak Ketuker):</label>
+                    <input type="text" id="input-nama" placeholder="Contoh: Saputra">
+                </div>
+
+                <div class="form-group">
+                    <label>Nomor Meja / Opsi:</label>
+                    <input type="text" id="input-meja" placeholder="Contoh: Meja 07 / Bawa Pulang">
+                </div>
+
+                <h4 class="section-title-sm">Ringkasan Item:</h4>
+                <div id="ringkasan-container">
+                    </div>
+
+                <div class="total-badge">
+                    <span>Total yang Harus Dibayar:</span>
+                    <span class="badge-price" id="total-halaman-2">Rp 0</span>
+                </div>
+
+                <button class="btn-action-maroon" id="ke-halaman-3">Lanjut ke Struk</button>
+            </div>
+            <footer class="app-footer" style="margin-top: 40px;">© 2026 KOOPinlabs. All Rights Reserved.</footer>
+        </section>
+
+
+        <section class="page" id="receipt-page">
+            <div class="content-section" style="padding-top: 20px;">
+                
+                <div class="receipt-paper">
+                    <div class="receipt-header">
+                        <h2>KOOPinlabs</h2>
+                        <p>Serius Enaknya, Bercanda Harganya</p>
+                    </div>
+                    
+                    <div class="receipt-meta">
+                        <div class="meta-row"><span>Pelanggan</span> <span id="struk-nama">: -</span></div>
+                        <div class="meta-row"><span>Lokasi/Meja</span> <span id="struk-meja">: -</span></div>
+                        <div class="meta-row"><span>Waktu</span> <span id="struk-waktu">: -</span></div>
+                    </div>
+
+                    <div class="receipt-items" id="struk-items-container">
+                        </div>
+
+                    <div class="receipt-total">
+                        <span>TOTAL AKHIR:</span>
+                        <span class="final-price" id="total-halaman-3">Rp 0</span>
+                    </div>
+
+                    <div class="receipt-footer">
+                        <p><i>Terima kasih sudah mengurangi stok kami!</i></p>
+                        <p><i>Struk ini sah jika Anda ikhlas.</i></p>
+                    </div>
+                </div>
+
+                <div class="alert-box">
+                    <p><i class="fa-solid fa-triangle-exclamation"></i> Klik tombol hijau di bawah untuk mengirim detail struk ini langsung ke WhatsApp Barista agar pesananmu segera dibuat!</p>
+                </div>
+
+                <button class="btn-secondary" id="btn-ulang"><i class="fa-solid fa-rotate-right"></i> Ulangi Order</button>
+                <button class="btn-whatsapp" id="btn-kirim-wa"><i class="fa-brands fa-whatsapp"></i> Kirim ke WhatsApp</button>
+
+            </div>
+            <footer class="app-footer">© 2026 KOOPinlabs. All Rights Reserved.</footer>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
